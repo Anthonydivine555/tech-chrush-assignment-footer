@@ -122,7 +122,7 @@ body {
 .hero-container {
   background-image:
     linear-gradient(to right bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)),
-    url(assets/hero-img-2.jpg);
+    url(hero-img-2.jpeg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -588,5 +588,13 @@ li {
     flex-direction: column;
     padding-top: 25px;
     gap: 10px;
+  }
+}
+
+@media (max-width: 450px){
+.top-section {
+    gap: 40px;
+    grid-template-columns: repeat(1, 1fr );
+    margin-bottom: 30px;
   }
 }
